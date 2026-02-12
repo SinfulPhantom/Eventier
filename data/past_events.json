@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Austin Tech Connect 2025",
+    "type": "networking",
+    "audience": "tech professionals, startup founders, investors",
+    "location": "Austin, TX",
+    "venue": "Brazos Hall",
+    "attendance": 450,
+    "budget": "$12,000",
+    "highlights": [
+      "Keynote by local VC partner",
+      "Speed networking sessions",
+      "Live demo showcase from 10 startups",
+      "Catered BBQ dinner"
+    ],
+    "outcome": "Generated 50+ investor-founder connections; 3 startups received follow-up funding meetings."
+  },
+  {
+    "title": "SF Design Summit",
+    "type": "conference",
+    "audience": "UX/UI designers, product managers, design students",
+    "location": "San Francisco, CA",
+    "venue": "The Revery",
+    "attendance": 180,
+    "budget": "$18,000",
+    "highlights": [
+      "6 workshop sessions on design systems",
+      "Portfolio review lounge",
+      "Panel: The Future of AI in Design",
+      "Rooftop networking reception"
+    ],
+    "outcome": "92% attendee satisfaction; 40% signed up for next year's early-bird tickets."
+  },
+  {
+    "title": "NYC Charity Gala for Education",
+    "type": "fundraiser",
+    "audience": "philanthropists, corporate sponsors, educators",
+    "location": "New York, NY",
+    "venue": "The Edison Ballroom",
+    "attendance": 500,
+    "budget": "$35,000",
+    "highlights": [
+      "Silent auction with 80 items",
+      "Live musical performance",
+      "Keynote by award-winning educator",
+      "Raised $250,000 for STEM programs"
+    ],
+    "outcome": "Exceeded fundraising goal by 25%; secured 5 new corporate sponsors for next year."
+  },
+  {
+    "title": "Chicago Food & Culture Festival",
+    "type": "festival",
+    "audience": "foodies, families, cultural enthusiasts",
+    "location": "Chicago, IL",
+    "venue": "Navy Pier Grand Ballroom",
+    "attendance": 3200,
+    "budget": "$60,000",
+    "highlights": [
+      "30 restaurant pop-up booths",
+      "Live cooking demonstrations",
+      "Cultural dance performances",
+      "Kids zone with interactive activities"
+    ],
+    "outcome": "Attracted city-wide media coverage; 15% increase in attendance over previous year."
+  },
+  {
+    "title": "Atlanta Startup Weekend",
+    "type": "hackathon",
+    "audience": "entrepreneurs, developers, business students",
+    "location": "Atlanta, GA",
+    "venue": "The Foundry at Puritan Mill",
+    "attendance": 200,
+    "budget": "$8,000",
+    "highlights": [
+      "54-hour build-a-startup challenge",
+      "Mentorship from 20 industry experts",
+      "Pitch competition with $10K prize",
+      "Sponsored by 5 tech companies"
+    ],
+    "outcome": "3 winning teams went on to join local accelerator programs."
+  },
+  {
+    "title": "Dallas Corporate Leadership Retreat",
+    "type": "corporate retreat",
+    "audience": "C-suite executives, senior managers",
+    "location": "Dallas, TX",
+    "venue": "Perot Museum Event Hall",
+    "attendance": 120,
+    "budget": "$22,000",
+    "highlights": [
+      "Executive coaching workshops",
+      "Team-building in museum exhibits",
+      "Private museum tour",
+      "Strategy planning sessions"
+    ],
+    "outcome": "Leadership team aligned on 3-year strategic plan; 98% rated it 'highly valuable'."
+  },
+  {
+    "title": "LA Music Industry Mixer",
+    "type": "networking",
+    "audience": "musicians, producers, record label reps, managers",
+    "location": "Los Angeles, CA",
+    "venue": "The LINE Hotel Rooftop",
+    "attendance": 220,
+    "budget": "$14,000",
+    "highlights": [
+      "Live DJ sets by up-and-coming artists",
+      "Panel: Breaking Into the Industry",
+      "A&R speed meetings",
+      "Sunset cocktail hour"
+    ],
+    "outcome": "12 artists signed meetings with labels; featured in Billboard online."
+  },
+  {
+    "title": "Denver Wellness Expo",
+    "type": "expo",
+    "audience": "health enthusiasts, wellness brands, fitness professionals",
+    "location": "Denver, CO",
+    "venue": "The Studios at Overland Crossing",
+    "attendance": 280,
+    "budget": "$7,500",
+    "highlights": [
+      "50 vendor booths",
+      "Yoga and meditation sessions",
+      "Nutrition workshop",
+      "Local healthy food trucks"
+    ],
+    "outcome": "All vendor spots sold out; 70% of attendees said they discovered a new wellness brand."
+  },
+  {
+    "title": "Seattle AI & Machine Learning Conference",
+    "type": "conference",
+    "audience": "AI researchers, ML engineers, data scientists, students",
+    "location": "Seattle, WA",
+    "venue": "The Waterfront at Silver Lake",
+    "attendance": 380,
+    "budget": "$16,000",
+    "highlights": [
+      "12 technical talks",
+      "Poster session with 30 research papers",
+      "Hands-on ML workshop",
+      "Sponsored by major cloud providers"
+    ],
+    "outcome": "3 research collaborations initiated; proceedings published in online journal."
+  },
+  {
+    "title": "Miami Art & Innovation Night",
+    "type": "cultural event",
+    "audience": "artists, tech innovators, collectors, media",
+    "location": "Miami, FL",
+    "venue": "Wynwood Walls Event Space",
+    "attendance": 550,
+    "budget": "$28,000",
+    "highlights": [
+      "Live mural painting by 5 artists",
+      "AR art installation demo",
+      "Panel: Where Art Meets Technology",
+      "Open bar and live DJ"
+    ],
+    "outcome": "Featured in Artnet News; 8 art pieces sold during the event totaling $45K."
+  }
+]

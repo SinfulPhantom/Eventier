@@ -1,0 +1,23 @@
+[project]
+name = "eventier"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0.20",
+    "openai==1.73.0",
+    "pydantic==2.11.3",
+    "python-dotenv==1.1.0",
+    "tavily-python==0.5.4",
+    "langchain>=0.3",
+    "langchain-openai>=0.3",
+    "langchain-community>=0.3",
+    "langchain-chroma>=0.2",
+    "langgraph>=0.2",
+    "beautifulsoup4>=4.12",
+    "httpx>=0.27",
+    "fpdf2>=2.8",
+    "ipykernel>=6.29",
+    "langchain-tavily>=0.2.17",
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "type": "email_blast",
+    "name": "Event Announcement Email",
+    "template": "Subject: You're Invited — {event_name}!\n\nHi {recipient_name},\n\nWe're thrilled to announce {event_name}, happening on {event_date} at {venue_name} in {location}.\n\n{event_description}\n\nWhat to expect:\n{highlights}\n\nDon't miss out — spots are limited!\n\n{cta_button}\n\nWe can't wait to see you there.\n\nBest,\nThe {organizer_name} Team"
+  },
+  {
+    "type": "social_media_post",
+    "name": "Instagram/Twitter Announcement",
+    "template": "🎉 Mark your calendars! {event_name} is coming to {location} on {event_date}.\n\n{short_description}\n\n📍 {venue_name}\n🎟️ {ticket_info}\n\n{hashtags}\n\nLink in bio to register!"
+  },
+  {
+    "type": "social_media_post",
+    "name": "LinkedIn Professional Announcement",
+    "template": "Excited to announce {event_name} — a {event_type} for {target_audience}.\n\n📅 {event_date}\n📍 {venue_name}, {location}\n\n{event_description}\n\nThis is a great opportunity to {value_proposition}.\n\nRegister now: {registration_link}\n\n{hashtags}"
+  },
+  {
+    "type": "press_release",
+    "name": "Event Press Release",
+    "template": "FOR IMMEDIATE RELEASE\n\n{event_name} Set to Take Place on {event_date} in {location}\n\n{location}, {current_date} — {organizer_name} today announced {event_name}, a {event_type} bringing together {target_audience} at {venue_name} on {event_date}.\n\n{event_description}\n\nKey highlights include:\n{highlights}\n\n\"We're excited to create an experience that {quote_about_impact},\" said {spokesperson_name}, {spokesperson_title} of {organizer_name}.\n\nFor more information and registration, visit {website}.\n\nMedia Contact:\n{contact_name}\n{contact_email}\n{contact_phone}"
+  },
+  {
+    "type": "flyer_copy",
+    "name": "Event Flyer",
+    "template": "{event_name}\n{tagline}\n\n{event_date} | {event_time}\n{venue_name}\n{venue_address}\n\n{short_description}\n\nFeaturing:\n{highlights}\n\nTickets: {ticket_info}\nRegister: {registration_link}\n\n{organizer_name} | {website}"
+  },
+  {
+    "type": "email_blast",
+    "name": "Reminder / Last Chance Email",
+    "template": "Subject: Last Chance — {event_name} is {days_until} Days Away!\n\nHi {recipient_name},\n\nJust a friendly reminder that {event_name} is right around the corner!\n\n📅 {event_date}\n📍 {venue_name}, {location}\n\n{short_description}\n\nOnly {spots_remaining} spots left — secure yours now.\n\n{cta_button}\n\nSee you soon!\n\nThe {organizer_name} Team"
+  }
+]
